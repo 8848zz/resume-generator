@@ -1,0 +1,14 @@
+candidates:
+  - name: "张三"
+    age: "28"
+    phone: "13800138000"
+    email: "zhangsan@example.com"
+    education: "本科"
+    job_type: python
+
+  - name: "李四"
+    age: "26"
+    phone: "13900139000"
+    email: "lisi@example.com"
+    education: "硕士"
+    job_type: data_analyst

@@ -1,0 +1,36 @@
+output:
+  directory: "/mnt/d/export/resume"
+
+jobs:
+  python:
+    name: "Python开发工程师"
+    skills:
+      - "熟悉Python基础语法、面向对象编程和常用标准库"
+      - "熟悉Flask、Django等Web开发框架"
+      - "了解MySQL、Redis等常用数据库"
+      - "具备接口开发、数据处理和自动化脚本的编写能力"
+    projects:
+      - "开发企业内部自动化办公系统，实现Excel、Word文档自动生成"
+      - "参与后台接口开发，完成用户登录、权限管理、数据查询等功能"
+
+  data_analyst:
+    name: "数据分析师"
+    skills:
+      - "熟悉Python数据分析库，如pandas、numpy、matplotlib"
+      - "熟悉Excel数据处理、透视表和常用函数"
+      - "掌握SQL查询，能够进行数据清洗和月度分析报告"
+      - "能够制作数据报表并输出分析结论"
+    projects:
+      - "完成销售数据分析项目，分析不同地区销售趋势"
+      - "使用Python自动生成周报和月度分析报告"
+
+  frontend:
+    name: "前端开发工程师"
+    skills:
+      - "熟悉HTML、CSS、JavaScript基础"
+      - "了解Vue、React前端框架"
+      - "能够完成页面布局、交互效果和接口联调"
+      - "具备良好的页面还原和用户体验优化能力"
+    projects:
+      - "完成企业官网首页，实现响应式布局"
+      - "参与后台管理系统前端页面开发，完成表格、表单和图表展示"
